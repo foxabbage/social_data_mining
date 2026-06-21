@@ -2,32 +2,14 @@
 
 ## 目标
 
-把下面三类数据合并为日级面板：
+获取所需要的评论，公告数据并标注和分析，人数数据需要进行手动下载。
 
-1. SteamDB 导出的在线人数 CSV
-2. Steam Review API 的好评/差评标签
-3. Steam News API 的公告数据
-
-然后生成：
-
-- `data/players_daily.csv`
-- `data/reviews_daily.csv`
-- `data/announcements_labeled.csv`
-- `data/event_panel.csv`
-- `output/figures/*.png`
-- `output/tables/did_results.csv`
-- `output/tables/sdid_results.csv`
-
-## 推荐运行顺序
+## 运行
 
 ```bash
 pip install -r requirements.txt
 
 python src/00_make_templates.py
-
-# 编辑 data/games.csv，把 steamdb_csv 路径改成你自己的原始 CSV
-# 编辑 data/events.csv，确认事件日期
-
 python src/01_process_steamdb_players.py --games data/games.csv --output data/players_daily.csv
 python src/02_collect_review_votes_daily.py --games data/games.csv --output-daily data/reviews_daily.csv
 python src/03_collect_announcements.py --games data/games.csv --output data/announcements_raw.csv

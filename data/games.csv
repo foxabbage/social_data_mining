@@ -1,0 +1,8 @@
+appid,game,group,event_id,steamdb_csv,start_date,end_date
+413150,Stardew Valley,treated,E1,data/raw/stardew_steamdb_raw.csv,2024-02-27,2026-04-02
+105600,Terraria,control,E1,data/raw/terraria_steamdb_raw.csv,2024-02-27,2026-04-02
+294100,RimWorld,control,E1,data/raw/rimworld_steamdb_raw.csv,2024-02-27,2026-04-02
+322330,Don't Starve Together,control,E1,data/raw/dont_starve_together_steamdb_raw.csv,2024-02-27,2026-04-02
+108600,Project Zomboid,control,E1,data/raw/project_zomboid_steamdb_raw.csv,2024-02-27,2026-04-02
+892970,Valheim,control,E1,data/raw/valheim_steamdb_raw.csv,2024-02-27,2026-04-02
+1623730,Palworld,control,E1,data/raw/palworld_steamdb_raw.csv,2024-02-27,2026-04-02

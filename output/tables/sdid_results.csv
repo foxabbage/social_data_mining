@@ -1,0 +1,6 @@
+﻿outcome,att,treated_post_avg,control_post_avg,treated_pre_weighted,control_pre_weighted,n_controls,figure,note,event_id
+log_peak_players,1.1849608592387053,12.135080689728948,10.817421904221646,10.973132173399861,10.840434247131265,5,output\figures\E1_sdid_like_log_peak_players.png,sdid_like,E1
+log_avg_players,1.274893972505689,11.840909398610329,10.131712130126944,10.58321710400303,10.148913808025334,5,output\figures\E1_sdid_like_log_avg_players.png,sdid_like,E1
+log_review_count,0.9544998048119187,6.993354092931965,6.076192953470662,6.038737539460515,6.07607620481113,5,output\figures\E1_sdid_like_log_review_count.png,sdid_like,E1
+positive_rate,0.004574150417360423,0.9897778189141204,0.9717232911192167,0.9830471478392605,0.9695667704617172,5,output\figures\E1_sdid_like_positive_rate.png,sdid_like,E1
+negative_rate,-0.004574150037679407,0.01022218108587965,0.028276707903399922,0.016952852160739457,0.030433228940580325,5,output\figures\E1_sdid_like_negative_rate.png,sdid_like,E1
